@@ -1,6 +1,6 @@
 # CRM Roles & Permission Management System
 
-**🎥 Video walkthrough:** [VIDEO_LINK_HERE](VIDEO_LINK_HERE)
+**🎥 Video walkthrough:** [Watch on Google Drive](https://drive.google.com/drive/folders/1N1hmp1-Og96o2T2BZE91OtBpeK-uA2uM)
 
 A multi-tenant mini-CRM where each organisation designs its own **permission templates**, such as "Junior Caller", "Manager" or "Auditor". Templates are reusable and need no code changes. Every rule is enforced on the **backend**.
 
